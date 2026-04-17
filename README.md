@@ -177,4 +177,4 @@ For full technical detail, see [METHODOLOGY.md](METHODOLOGY.md).
 
 ---
 
-*NUST — SEECS | Deep Learning | Lab 05 | 2026*
+*NUST — SINES | Deep Learning in LIfe Sciences | Lab 05 | 2026*
