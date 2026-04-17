@@ -1,0 +1,8 @@
+# Install DeepChem first (it pulls rdkit and other chemistry deps automatically):
+# pip install --pre deepchem
+#
+# Then install the rest:
+torch>=2.0.0
+tensorflow>=2.12.0
+numpy>=1.23.0
+matplotlib>=3.7.0
